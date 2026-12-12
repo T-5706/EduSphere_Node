@@ -9,5 +9,4 @@ router.post('/register', register);
 router.post('/login', login);
 router.get('/me', protect, me);
 router.post('/profile-picture', protect, upload.single('profilePicture'), updateProfilePicture);
-
 export default router;
